@@ -16,7 +16,8 @@ if __name__ == "__main__":
     env = os.environ.get("APP_ENV", "development").lower()
     is_prod = env == "production"
     
-    host = os.environ.get("HOST", "0.0.0.0" if is_prod else "127.0.0.1")
+    # Bind to 0.0.0.0 by default so it can be reached via localhost, 127.0.0.1, or network IP
+    host = os.environ.get("HOST", "0.0.0.0")
     port = int(os.environ.get("PORT", 8000))
 
     print("--------------------------------------------------")
