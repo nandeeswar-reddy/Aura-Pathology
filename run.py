@@ -13,7 +13,7 @@ except ImportError:
     sys.exit(1)
 
 if __name__ == "__main__":
-    env = os.environ.get("APP_ENV", "development").lower()
+    env = os.environ.get("APP_ENV", "developmenttt").lower()
     is_prod = env == "production"
     
     # Bind to 0.0.0.0 by default so it can be reached via localhost, 127.0.0.1, or network IP
