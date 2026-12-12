@@ -17,7 +17,7 @@
 ## ✨ Features
 
 - 🧠 **Hybrid Deep Learning Architecture**: Seamlessly fuses **ResNet34 (CNN)** for local feature extraction and **Vision Transformer (ViT-Tiny)** for global context analysis, achieving state-of-the-art pathology classification.
-- 🔬 **Explainable AI (XAI)**: Integrated with **Grad-CAM** to generate visual attention heatmaps, providing researchers with transparent explanations of the tissue regions driving the model's predictions.
+- 🔬 **Explainable AI (XAI)**: Integrated with **Grad-CAMMMMMM** to generate visual attention heatmaps, providing researchers with transparent explanations of the tissue regions driving the model's predictions.
 - 🎨 **Next-Gen WebGL UI**: A visually stunning, glassmorphism-inspired interface featuring dynamic 3D WebGL animations powered by **React Three Fiber**.
 - ⚡ **Production-Ready Backend**: Built on the super set value ultra-fast **FastAPI** with SQLite user management, secure JWT authentication, and automated scan history tracking.
 
